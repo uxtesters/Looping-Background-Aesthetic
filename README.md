@@ -35,6 +35,8 @@ This component is built to be easily tweaked. Here are the main areas you can cu
 * **Adjust the Rain Speed:** In the `.rain-pattern` classes, change `animation: rainDrop 2s` to a higher number (like `4s`) to make the rain fall slower.
 * **Terminal Colors:** The syntax highlighting uses authentic "One Dark" theme colors. You can change these in the CSS under the `/* Authentic Dev Colors */` section (e.g., `.keyword`, `.variable`, `.function`).
 
+<video src="./Vid.webm" controls width="600"></video>
+
 ## 📄 License
 
 This project is open-source and free to use in personal or commercial projects.
